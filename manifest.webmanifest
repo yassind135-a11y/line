@@ -1,7 +1,7 @@
 {
-  "name": "قلبين | محادثة خاصة",
-  "short_name": "قلبين",
-  "description": "قلبين — مساحة محادثة خاصة لشخصين",
+  "name": "محادثة خاصة",
+  "short_name": "محادثة",
+  "description": "مساحة محادثة خاصة",
   "lang": "ar",
   "dir": "rtl",
   "display": "standalone",
